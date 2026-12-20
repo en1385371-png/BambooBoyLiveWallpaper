@@ -6,12 +6,23 @@
         android:required="false" />
 
     <application
-        android:label="Bamboo Boy Live Wallpaper"
+        android:label="Bamboo Boy"
         android:theme="@android:style/Theme.Material.Light.NoActionBar">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
 
         <service
             android:name=".BambooWallpaperService"
-            android:label="Bamboo Boy"
+            android:label="Bamboo Boy Live Wallpaper"
             android:permission="android.permission.BIND_WALLPAPER"
             android:exported="true">
 
@@ -22,7 +33,9 @@
             <meta-data
                 android:name="android.service.wallpaper"
                 android:resource="@xml/wallpaper" />
+
         </service>
 
     </application>
+
 </manifest>
